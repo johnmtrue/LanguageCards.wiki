@@ -20,6 +20,8 @@ Output: `androidApp/build/outputs/apk/debug/androidApp-debug.apk`
 ./gradlew :androidApp:testDebugUnitTest
 ```
 
+This runs JVM tests for the Android app, including database-backed tests such as `DeckRepositoryTest` and `StatsRepositoryTest`.
+
 ### Release build
 
 ```bash

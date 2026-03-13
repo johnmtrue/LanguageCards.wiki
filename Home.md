@@ -15,12 +15,12 @@ Welcome to the **Language Cards** wiki. Language Cards is a flashcard app for le
 
 ## Features
 
-- **Bidirectional practice** — Practice in both directions (English → Foreign and Foreign → English)
-- **Hit/miss tracking** — Per card and per direction, to prioritize difficult cards
-- **Session summary** — See accuracy and progress after each practice round
-- **Overall stats** — Track total hits, misses, and accuracy across all sessions
-- **Deck management** — Add, delete, and restore decks; import custom decks from JSON (Android)
-- **Built-in decks** — French (Basics, Past Tense, Conversation); Spanish (Basics, Conversation); German (Basics, Conversation)
+- **Bidirectional practice** — Practice in both directions (e.g. English → French and French → English) for each language combination.
+- **Per-card, per-direction stats** — Track hits and misses separately for each card and direction to prioritize difficult material.
+- **Stats screen by language and direction** — See overall accuracy plus a breakdown by practice direction for the currently selected language combination.
+- **Session summary** — See accuracy and progress after each practice round.
+- **Deck management** — Add, delete, and restore decks; import custom decks from JSON with overwrite prompts on duplicates.
+- **Built-in decks** — French (Basics, Past Tense, Conversation); Spanish (Basics, Conversation); German (Basics, Conversation).
 
 ---
 
